@@ -13,15 +13,27 @@ I help business owners capture leads, get estimates out faster, take manual work
 
 I map the current process, identify bottlenecks, design and build the solution, test it with realistic examples, and handle deployment and handoff.
 
-## Selected work
+## Products I’ve built
 
-| Project | What I worked on |
-| --- | --- |
-| **QuikPub** | AI-assisted marketing software spanning onboarding, opportunity discovery, content and campaign drafts. Tested connected Google Search workflows: targeting, keywords, forecasting, budget comparisons, reporting and paused campaign creation. Meta and LinkedIn pilot integrations are separate from verified publishing or ad activation. |
-| **Regal Operations** | Construction CRM and estimating: inquiry tracking, takeoffs, pricing, estimates and job reporting. |
-| **Regal Property Protection** | Public service-business website, original branding and Supabase-backed lead capture; separate from the internal CRM. |
-| **Quantum Financial Network** | Publication design and editorial workflows: track sources, review drafts and prepare material for publishing. |
-| **Predictive analytics projects** | Python and SQL ingestion, historical evaluation and reporting. Research and paper-testing, not customer performance claims. |
+### QuikPub · Founder & Product Developer
+
+**Your 24/7 marketing agency. Powered by AI.** I founded QuikPub so small teams can discover opportunities, make a plan, create content, and prepare campaigns for review in one place. I conceived the product and designed its onboarding, Intelligence Center, and creative and advertising workflows. The stack includes Next.js, Supabase, MotherDuck, Vercel and OpenRouter. Google Search targeting, keyword research, forecasts, reporting and paused campaign creation were tested; Meta and LinkedIn integration work is not a claim of live automated publishing.
+
+### Regal Operations · Product Creator & Developer, Regal co-owner
+
+**From estimate to job profitability in one place.** I conceived and designed Regal’s internal construction operations platform to organize inquiries, takeoffs, pricing, estimate review and project tracking. The Supabase-backed system is separate from Regal’s public site. The sanitized estimating demo uses fictional records; broader finance and profitability reporting are not presented as independently verified production workflows.
+
+### Regal Property Protection · Co-owner & Website Product Developer
+
+**One trusted team for your home.** I co-own Regal and led the design and development of its original branding and public website. Customers can find Raleigh-area repairs, remodeling or ongoing maintenance and submit an estimate request. The site is live on Vercel with Supabase-backed lead capture. Branded notification improvements are a separate proposed release.
+
+### Quantum Financial Network · Founder & Product Developer
+
+**The signals shaping the future of money.** I founded QFN as a financial-intelligence publication about digital assets, stablecoins, tokenized finance and the infrastructure behind money movement. I designed the publication, brand and editorial workflow for finding sources, reviewing analysis and preparing it for readers. The publication is live; the offline editorial demo shows review and handoff, not live signal freshness or automated external publishing.
+
+### Predictive analytics · Developer & Researcher
+
+I built Python and SQL workflows for historical data ingestion, evaluation and reporting. The sanitized forecasting demo uses synthetic work orders, a time-based holdout and a baseline comparison. It is a research demonstration, not a claim about customer outcomes or investment performance.
 
 ## Technical experience
 
@@ -30,4 +42,6 @@ I map the current process, identify bottlenecks, design and build the solution, 
 - **Applications and data:** Next.js, React, JavaScript, Supabase, PostgreSQL, SQL, Python, MotherDuck, DuckDB, APIs, webhooks, and transactional email with ZeptoMail and Zoho.
 - **Security and delivery:** Server-side API calls, tenant data boundaries, access checks, regression tests, GitHub pull requests, Vercel and cloud deployments. For example, QuikPub’s Google Ads rewrite path keeps connected advertiser data out of the external model request.
 
-I define requirements and data models, use AI tools to assist with development and troubleshooting, and personally test and refine what ships. Production repositories and customer data are private.
+**Multimedia:** Hands-on HeyGen production for existing avatar-led financial and educational explainers, separate from QuikPub’s gated video API adapter. It supports my software and marketing automation work rather than replacing it.
+
+I conceived and designed these products, defined the requirements and directed development. I use AI tools to assist with implementation and troubleshooting, and I review and test what ships. Production repositories and customer data are private.
