@@ -8,10 +8,10 @@ I help business owners capture leads, get estimates out faster, take manual work
 
 - **Capture leads and get customers started.** Websites and branding, lead capture, sales CRM, follow-ups, and customer or employee onboarding.
 - **Run jobs and see what you’re earning.** Project management, construction estimating, invoicing, expense tracking, financial reporting, and near-real-time revenue, operating income and profitability dashboards when the source systems support them.
-- **Automate work without replacing the tools you rely on.** Process analysis, AI integrations and custom agents with approval steps, SaaS apps, customer portals, API and OAuth connections, and repairs to existing software.
+- **Automate work without replacing the tools you rely on.** Process analysis, AI integrations and custom agents with human-in-the-loop (HITL) approval steps, SaaS apps, customer portals, API and OAuth connections, and repairs to existing software.
 - **Turn data and ideas into decisions and campaigns.** Databases, data pipelines, predictive analytics, marketing research, creative production, newsletters, SEO and ad workflows.
 
-I map the current process, identify bottlenecks, design and build the solution, test it with realistic examples, and handle deployment and handoff.
+I map the current process, identify bottlenecks, design and build the solution, test it with realistic examples, and handle deployment and handoff. My human-in-the-loop AI framework keeps people responsible for consequential decisions: AI proposes or drafts, designated people review and approve or revise, and only authorized actions proceed. I validate each workflow and design for traceable decisions and safe escalation.
 
 ## Products I’ve built
 
